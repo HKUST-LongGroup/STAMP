@@ -29,6 +29,12 @@
 
 </div>
 
+## How does this differ from STAMPlus?
+
+STAMP predicts foreground and background for a target. STAMPlus extends this design to a structured list with multiple output classes. In both methods, text generation contributes to end-to-end latency.
+
+[STAMPlus paper](https://arxiv.org/abs/2608.02791) · [STAMPlus code](https://github.com/HKUST-LongGroup/STAMPlus)
+
 ## 📖 Introduction
 
 **STAMP** (**S**imultaneous **T**extual **A**ll-**M**ask **P**rediction) is a novel MLLM-based segmentation paradigm that resolves the core “trilemma” in current methods: balancing **dialogue ability**, **segmentation performance**, and **inference speed**.
@@ -356,10 +362,12 @@ If you find this work useful, please cite our paper:
 
 ```bibtex
 @inproceedings{liu2026STAMP,
-      title={Better, Stronger, Faster: Tackling the Trilemma in MLLM-based Segmentation with Simultaneous Textual Mask Prediction}, 
-      author={Jiazhen Liu and Mingkuan Feng and Long Chen},
-      year={2026},
-      booktitle={CVPR}
+  title = {Better, Stronger, Faster: Tackling the Trilemma in MLLM-based Segmentation with Simultaneous Textual Mask Prediction},
+  author = {Jiazhen Liu and Mingkuan Feng and Long Chen},
+  year = {2026},
+  booktitle = {CVPR},
+  pages = {33121--33130},
+  url = {https://arxiv.org/abs/2512.00395}
 }
 ```
 
