@@ -35,6 +35,12 @@ STAMP predicts foreground and background for a target. STAMPlus extends this des
 
 [STAMPlus paper](https://arxiv.org/abs/2608.02791) · [STAMPlus code](https://github.com/HKUST-LongGroup/STAMPlus)
 
+## Interactive example
+
+Inspect seven published examples and compare four latency settings. The notebook includes a timing harness for your own workload.
+
+[Interactive demo](https://huggingface.co/spaces/realzL/stamp-latency-lab) · [Notebook](https://github.com/jiazhen-code/about.me/blob/main/notebooks/segmentation_latency.ipynb) · [Open in Colab](https://colab.research.google.com/github/jiazhen-code/about.me/blob/main/notebooks/segmentation_latency.ipynb) · [Research note](https://jiazhen-code.github.io/about.me/blog/mask-latency/) · [Paper and BibTeX](https://jiazhen-code.github.io/about.me/papers/stamp/)
+
 ## 📖 Introduction
 
 **STAMP** (**S**imultaneous **T**extual **A**ll-**M**ask **P**rediction) is a novel MLLM-based segmentation paradigm that resolves the core “trilemma” in current methods: balancing **dialogue ability**, **segmentation performance**, and **inference speed**.
