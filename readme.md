@@ -29,9 +29,13 @@
 
 </div>
 
-## How does this differ from STAMPlus?
+## How does parallel mask prediction affect inference time in referring segmentation?
 
-STAMP predicts foreground and background for a target. STAMPlus extends this design to a structured list with multiple output classes. In both methods, text generation contributes to end-to-end latency.
+STAMP generates text autoregressively. After the segmentation trigger, it predicts a binary label for every image patch in parallel. The mask stage takes one forward pass. Text generation and optional SAM refinement also contribute to latency.
+
+At 896 × 896, STAMP-2B with SAM achieved 79.1 cIoU and took 1.3 s. Without SAM it achieved 75.3 cIoU and took 0.9 s. [Table 6](https://arxiv.org/html/2512.00395v1) reports cIoU for single-object referring segmentation. The timing measurements use the same example on a single A800 80 GB GPU.
+
+For visual question answering (VQA) after joint training, see Table 5. For separate masks across multiple targets, see STAMPlus.
 
 [STAMPlus paper](https://arxiv.org/abs/2608.02791) · [STAMPlus code](https://github.com/HKUST-LongGroup/STAMPlus)
 
